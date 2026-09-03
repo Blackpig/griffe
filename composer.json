@@ -1,0 +1,64 @@
+{
+    "name": "blackpig-creatif/griffe",
+    "description": "A tiny, zero-JS Blade component that signs a Laravel site with a Blackpig Créatif attribution link",
+    "keywords": [
+        "laravel",
+        "blade",
+        "blade-component",
+        "footer",
+        "attribution",
+        "credit",
+        "signature",
+        "blackpig-creatif",
+        "griffe"
+    ],
+    "homepage": "https://github.com/blackpig-creatif/griffe",
+    "license": "MIT",
+    "authors": [
+        {
+            "name": "Stuart Hallewell",
+            "email": "stuart@blackpig.eu",
+            "role": "Developer"
+        }
+    ],
+    "require": {
+        "php": "^8.4",
+        "illuminate/support": "^12.0|^13.0"
+    },
+    "require-dev": {
+        "laravel/pint": "^1.18",
+        "orchestra/testbench": "^10.0|^11.0",
+        "pestphp/pest": "^4.0",
+        "pestphp/pest-plugin-laravel": "^4.0"
+    },
+    "autoload": {
+        "psr-4": {
+            "BlackpigCreatif\\Griffe\\": "src/"
+        }
+    },
+    "autoload-dev": {
+        "psr-4": {
+            "BlackpigCreatif\\Griffe\\Tests\\": "tests/"
+        }
+    },
+    "scripts": {
+        "test": "vendor/bin/pest",
+        "test-coverage": "vendor/bin/pest --coverage",
+        "format": "vendor/bin/pint"
+    },
+    "config": {
+        "sort-packages": true,
+        "allow-plugins": {
+            "pestphp/pest-plugin": true
+        }
+    },
+    "extra": {
+        "laravel": {
+            "providers": [
+                "BlackpigCreatif\\Griffe\\GriffeServiceProvider"
+            ]
+        }
+    },
+    "minimum-stability": "stable",
+    "prefer-stable": true
+}
