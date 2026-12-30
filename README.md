@@ -67,7 +67,7 @@ Add `text` to bring the label back into view alongside the mark:
 ```blade
 <footer class="bg-forest text-white/70 text-sm">
     <div class="mx-auto max-w-6xl px-6 py-8 flex justify-between">
-        <p>&copy; {{ now()->year }} Chic et Unique</p>
+        <p>&copy; {{ now()->year }} Acme</p>
         <x-griffe::signature icon text="by" class="opacity-70 hover:opacity-100" />
     </div>
 </footer>
